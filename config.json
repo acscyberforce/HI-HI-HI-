@@ -13,13 +13,13 @@
 	"antiInbox": false,
 	"language": "en",
 	"notesLanguage": "change to your language with ISO 639-1 code, available languages: vi (Vietnamese), en (English)",
-	"nickNameBot": "Hinata Bot",
+	"nickNameBot": "𝐓𝐨𝐧𝐦𝐨𝐲 シ︎ 𝐁𝐚𝐛𝐲 ♥︎シ︎",
 	"prefix": "!",
 	"adminOnly": {
 		"enable": false,
 		"ignoreCommand": []
 	},
-	"adminBot": ["61587218111370"],
+	"adminBot": ["61596741490919"],
 	"whiteListMode": {
 		"enable": false,
 		"whiteListIds": [],
